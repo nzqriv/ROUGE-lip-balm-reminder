@@ -1,0 +1,9 @@
+{
+  "name": "ROUGE Lip Balm Reminder",
+  "short_name": "ROUGE",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#250b17",
+  "theme_color": "#4a1024",
+  "icons": []
+}
